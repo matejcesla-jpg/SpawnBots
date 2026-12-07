@@ -1,0 +1,26 @@
+enabled: true
+interval-minutes: 60
+target-radius: 200
+spawn-radius: 12
+remove-group-on-target-death: true
+silent-bot-join-leave: true
+minimum-player-kills: 0
+debug: true
+kill-thresholds:
+  easy-max: 9
+  medium-max: 24
+  hard-max: 49
+group-sizes:
+  easy: [2, 3]
+  medium: [2, 4]
+  hard: [3, 5]
+  expert: [4, 5]
+# Verify templates against /vexbot help for your installed version.
+commands:
+  silent: "vexbot settings silent on"
+  create-team: "vexbot team create {team}"
+  set-difficulty: "vexbot team {team} difficulty preset {difficulty}"
+  spawn: "vexbot team {team} massspawn {count} randomgear {x} {y} {z}"
+  add-target: "vexbot team {team} targets add {player}"
+  surround: "vexbot team {team} surround {player} {radius}"
+  delete-team: "vexbot team delete {team} confirm"

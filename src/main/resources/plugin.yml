@@ -1,0 +1,13 @@
+name: SpawnBots
+version: 1.0.0
+main: cz.frostffa.spawnbots.SpawnBotsPlugin
+api-version: '1.21'
+softdepend: [VexBot]
+commands:
+  spawnbots:
+    description: Manage SpawnBots
+    usage: /spawnbots <status|now|reload|clear>
+    permission: spawnbots.admin
+permissions:
+  spawnbots.admin:
+    default: op
